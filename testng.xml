@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Liverpool QA Automation Suite" verbose="1">
+    <listeners>
+        <listener class-name="com.liverpool.listeners.TestListener"/>
+    </listeners>
+    <test name="Liverpool E2E Shopping Flow">
+        <classes>
+            <class name="com.liverpool.tests.LiverpoolShoppingFlowTest"/>
+        </classes>
+    </test>
+</suite>
