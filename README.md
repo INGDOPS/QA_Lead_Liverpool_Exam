@@ -1,4 +1,4 @@
-# Liverpool QA Automation Exam - Selenium Java
+# Liverpool QA Lead Exam - Selenium Java
 
 Framework de automatización creado para resolver el examen técnico QA Automation de Liverpool.
 
